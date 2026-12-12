@@ -117,7 +117,7 @@ author_profile: true
     - 전종선, 한선하, 박지현, 이주현, & 안선응. (2012). 대형복합시스템에 대한 예방보전 정책의 결정. 대한산업공학회 추계학술대회 논문집, 760-766.
 
 #### Patents
- - Apparatus and method for measuring physical properties of hairpin coils, and method of forming hairpin coils based on the same. Ji Hyun Park; Dong Wook Yang; Eun Ho Lee; Young Dae SHIM. US Patent US20240151758A1 (2024) & KR Patent KR1020220146149A (2022)
+ - Apparatus and method for measuring physical properties of hairpin coils, and method of forming hairpin coils based on the same. Ji Hyun Park; Dong Wook Yang; Eun Ho Lee; Young Dae SHIM. US Patent US12663451B2 (2026) & KR Patent KR1020220146149A (2022)
     
 #### Awards
 - Best paper: RUL prediction model of Lithium-ion battery based on Bayesian MCMC method, 2021 HYUNDAI MOTOR GROUP CONFERENCE (현대자동차그룹 학술대회)
