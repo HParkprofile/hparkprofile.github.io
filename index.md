@@ -9,11 +9,12 @@ author_profile: true
 <img src="/images/unnamed.jpg" width="200" height="250">  
 
 ### Jihyun Park  
-##### Data Scientist
+##### IT Manager
 
 `Senior Manager, Ph. D.`  
-`Data Science Team`  
-`HYUNDAI MOBIS`  
+`Department of IT`  
+`HYUNDAI MOBIS`
+`Mobis North America LLC. - South Carolina`
 
 `E-mail: pjh3226 (at) gmail (dot) com`
 
@@ -28,10 +29,13 @@ author_profile: true
 
 
 #### Career
-- 2020.11 - present, Senior Manager, HYUNDAI Mobis, Korea
+- Oct 2026 - present, Senior Manager, Mobis North America LLC. - South Carolina, USA
+    - IT Expatriate, Department of IT
+    - Scope: MES, ERP, Security, Infrastructure, Network, and Office Systems
+- Nov 2020 - Sep 2026, Senior Manager, HYUNDAI Mobis, Korea
     - Data Science Team
     - Manufacturing IT Team
-- 2019.04 - 2020.10, Senior Researcher, Korea Shipbuilding & Offshore Engineering(KSOE), Korea
+- Apr 2019 - Oct 2020, Senior Researcher, Korea Shipbuilding & Offshore Engineering(KSOE), Korea
     - Artificial Intelligence PM / Advanced Technology Research Institute
     
 #### Education
@@ -74,6 +78,7 @@ author_profile: true
 #### Publications ([Google Scholar](https://scholar.google.com/citations?hl=en&user=NWQlAukAAAAJ&view_op=list_works&authuser=1&gmla=AJsN-F6FbDzdCqhkmH5E_BT0ykXDWLUg9zb8jvh7x8kBGgI5KfVUgX5qbYOWDKX4NfVggNsxJPkJ5ILcHADUoI6kA6ts7HGN4zrcTWZT8VU8R7l_j0iKItA)) ([Repository](https://github.com/HParkprofile/Papers))
 
 - International
+    - Park, J. H., & Kim, Y. G. (2026). A Neuro-Symbolic framework for trustworthy agentic AI in industrial code review. Information and Software Technology, 108293.
     - Y. -D. Shim, J. Kim, C. Kim, J. Park, D. -W. Yang and E. -H. Lee (2024). Evaluation of Mechanical Properties Considering Uncertainties for Hairpin Coils in Electric Vehicle Motor Manufacturing. IEEE Access, 12, 45318-45330.
     - Lee, J., Park, J., & Ahn, S. (2018). On determining a non-periodic preventive maintenance schedule using the failure rate threshold for a repairable system. Smart Structures and Systems, 22(2), 151-159.
     - Park, J., Lee, J., & Ahn, S. (2018). Bayesian Approach for Estimating the Probability of Cartel Penalization under the Leniency Program. Sustainability, 10(6), 1-15.
