@@ -11,7 +11,7 @@ author_profile: true
 ### Jihyun Park  
 ##### IT Manager
 
-`Senior Manager, Ph. D., IT expatrate`  
+`Senior Manager, Ph. D., IT Expatriate`  
 `Department of IT`  
 `HYUNDAI MOBIS`
 
@@ -20,8 +20,7 @@ author_profile: true
 `E-mail: pjh3226 (at) gmail (dot) com`
 
 ####  Research Interests
-- Data analytics
-- Data scientist
+- Data analytics, Data Science
 - Artificial intelligence
 - Prognostics and health management
 - Manufacturing process optimization
@@ -50,9 +49,9 @@ author_profile: true
 
 #### Technical Skills
 -	Data analytics software: Python, R
--	Deep learning framework library: tensorflow, theano, keras, Pytorch, Langchain
+-	Deep Learning Frameworks & Libraries: TensorFlow, Theano, Keras, PyTorch, LangChain
 -	Data analytics platform: Spark, Hive, Kubeflow, Tableau, PowerBI, GCP BigQuery
--	Database: MS SQL, Postgre, MongoDB, ChormaDB
+-	Databases: MS SQL Server, PostgreSQL, MongoDB, ChromaDB
 
 
 #### Academic Experience
