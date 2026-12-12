@@ -11,10 +11,11 @@ author_profile: true
 ### Jihyun Park  
 ##### IT Manager
 
-`Senior Manager, Ph. D.`  
+`Senior Manager, Ph. D., IT expatrate`  
 `Department of IT`  
 `HYUNDAI MOBIS`
-`Mobis North America LLC. - South Carolina`
+
+`- Mobis North America LLC. - South Carolina`
 
 `E-mail: pjh3226 (at) gmail (dot) com`
 
